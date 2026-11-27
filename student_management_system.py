@@ -1,9 +1,3 @@
-
-# Student Management System
-# Python OOP Assignment
-# Django Batch-14 Module-4
-
-# Parent Class
 class Student:
 
     def __init__(self, name, student_id, email, age, department, marks=None):
@@ -254,3 +248,4 @@ def main():
 if __name__ == "__main__":
 
     main()
+    
